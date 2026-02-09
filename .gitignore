@@ -3,6 +3,7 @@ DL_mini-projects/
 venv/
 env/
 .venv/
+.data/
 
 # Python
 __pycache__/
@@ -14,6 +15,7 @@ build/
 develop-eggs/
 dist/
 downloads/
+
 eggs/
 .eggs/
 lib/
@@ -25,7 +27,8 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-
+# Ignore datasets
+data/
 # Jupyter Notebook
 .ipynb_checkpoints/
 *.ipynb_checkpoints
@@ -42,12 +45,18 @@ wheels/
 Thumbs.db
 
 # Data files (if needed)
+# Data formats
 *.csv
-*.pkl
-*.pickle
+*.zip
+*.tar
+*.tar.gz
+*.jpg
+*.png
+
+# Model artifacts
 *.h5
-*.npy
-*.npz
+*.keras
+
 
 # Models and checkpoints
 *.pth
